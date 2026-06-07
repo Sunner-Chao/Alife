@@ -1,20 +1,47 @@
-/*/*
-/*.*
-
-!/.gemini
-!/Demos
-!/Tests
-!/Sources
-
-!/.gitignore
-!/Alife.slnx
-!/Directory.Build.props
-
-!/README.md
-!/LICENSE
-
-!/点我发布.cmd
-!/点我启动.cmd
-
-obj/
+# Build outputs
 bin/
+obj/
+**/bin/
+**/obj/
+.vs/
+
+# Local runtime/toolchains
+.dotnet/
+Runtime/
+Outputs/
+Storage/
+
+# Logs and local data
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Python caches
+__pycache__/
+**/__pycache__/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded packages and model/runtime binaries
+*.dll
+*.exe
+*.pdb
+*.bin
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.nupkg
+*.zip
+*.7z
+*.tar
+*.gz
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
